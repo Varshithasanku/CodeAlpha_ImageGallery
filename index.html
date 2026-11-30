@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pixel Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Pixel<span>Gallery.</span></h1>
+        <p>Explore the beauty through photographs</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <section class="intro">
+            <h2>Our Photography Collection</h2>
+            <p>Beautiful moments captured through a lens.</p>
+        </section>
+
+        <!-- Category Filters -->
+        <div class="filters">
+
+            <button class="filter-btn active"
+                data-category="all">All</button>
+
+            <button class="filter-btn"
+                data-category="nature">Nature</button>
+
+            <button class="filter-btn"
+                data-category="architecture">Architecture</button>
+
+            <button class="filter-btn"
+                data-category="animals">Animals</button>
+
+        </div>
+
+        <!-- Gallery -->
+        <section class="gallery" id="gallery"></section>
+
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeBtn">&times;</button>
+
+        <button class="nav-btn prev-btn" id="prevBtn">
+            &#10094;
+        </button>
+
+        <div class="lightbox-content">
+
+            <img src="" alt="Selected photograph"
+                id="lightboxImage">
+
+            <h3 id="imageTitle"></h3>
+
+            <p id="imageCategory"></p>
+
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn">
+            &#10095;
+        </button>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Pixel Gallery | CodeAlpha Internship Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
