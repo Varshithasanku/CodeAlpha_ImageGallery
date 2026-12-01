@@ -34,4 +34,4 @@ different categories and view images in a lightbox.
 CodeAlpha Frontend Development Internship
 
 ## Author
-Your Name
+Sanku Varshitha
